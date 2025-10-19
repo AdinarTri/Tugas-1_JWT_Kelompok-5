@@ -1,0 +1,137 @@
+{
+	"info": {
+		"_postman_id": "1da906fe-9c84-4612-9e7e-cf08c29145e3",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45060685"
+	},
+	"item": [
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"username\": \"user1\",\r\n    \"password\": \"pass123\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:5000/login",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Product",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MDg5MDkwNCwianRpIjoiMzVlN2Q3MTAtMDg5ZC00ZTYwLTlkMmUtOTJmYzNmNzFjOWI5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6InVzZXIxIiwibmJmIjoxNzYwODkwOTA0LCJjc3JmIjoiYzUxY2VlNzAtZmQ2YS00YjM0LTliZGUtODg5MGFlMDBkOTZkIiwiZXhwIjoxNzYwODkyNzA0fQ.CVlPK8dsAEyDXoLUqg1Mvtgx62pm9fUgTlUSmudSQu8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5002/products",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5002",
+					"path": [
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Logout",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MDg5MDkwNCwianRpIjoiMzVlN2Q3MTAtMDg5ZC00ZTYwLTlkMmUtOTJmYzNmNzFjOWI5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6InVzZXIxIiwibmJmIjoxNzYwODkwOTA0LCJjc3JmIjoiYzUxY2VlNzAtZmQ2YS00YjM0LTliZGUtODg5MGFlMDBkOTZkIiwiZXhwIjoxNzYwODkyNzA0fQ.CVlPK8dsAEyDXoLUqg1Mvtgx62pm9fUgTlUSmudSQu8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5000/logout",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5000",
+					"path": [
+						"logout"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Product Again",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MDg5MDkwNCwianRpIjoiMzVlN2Q3MTAtMDg5ZC00ZTYwLTlkMmUtOTJmYzNmNzFjOWI5IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6InVzZXIxIiwibmJmIjoxNzYwODkwOTA0LCJjc3JmIjoiYzUxY2VlNzAtZmQ2YS00YjM0LTliZGUtODg5MGFlMDBkOTZkIiwiZXhwIjoxNzYwODkyNzA0fQ.CVlPK8dsAEyDXoLUqg1Mvtgx62pm9fUgTlUSmudSQu8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:5002/products",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "5002",
+					"path": [
+						"products"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
